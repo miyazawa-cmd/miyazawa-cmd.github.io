@@ -29,6 +29,34 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://miyazawa-cmd.github.io/aquariumlog/guides/fr/"/>
   </url>
   <url>
+    <loc>https://miyazawa-cmd.github.io/aquariumlog/guides/en/algae.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://miyazawa-cmd.github.io/aquariumlog/guides/en/algae.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://miyazawa-cmd.github.io/aquariumlog/guides/ja/algae.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://miyazawa-cmd.github.io/aquariumlog/guides/de/algae.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://miyazawa-cmd.github.io/aquariumlog/guides/fr/algae.html"/>
+  </url>
+  <url>
+    <loc>https://miyazawa-cmd.github.io/aquariumlog/guides/ja/algae.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://miyazawa-cmd.github.io/aquariumlog/guides/en/algae.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://miyazawa-cmd.github.io/aquariumlog/guides/ja/algae.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://miyazawa-cmd.github.io/aquariumlog/guides/de/algae.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://miyazawa-cmd.github.io/aquariumlog/guides/fr/algae.html"/>
+  </url>
+  <url>
+    <loc>https://miyazawa-cmd.github.io/aquariumlog/guides/de/algae.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://miyazawa-cmd.github.io/aquariumlog/guides/en/algae.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://miyazawa-cmd.github.io/aquariumlog/guides/ja/algae.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://miyazawa-cmd.github.io/aquariumlog/guides/de/algae.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://miyazawa-cmd.github.io/aquariumlog/guides/fr/algae.html"/>
+  </url>
+  <url>
+    <loc>https://miyazawa-cmd.github.io/aquariumlog/guides/fr/algae.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://miyazawa-cmd.github.io/aquariumlog/guides/en/algae.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://miyazawa-cmd.github.io/aquariumlog/guides/ja/algae.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://miyazawa-cmd.github.io/aquariumlog/guides/de/algae.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://miyazawa-cmd.github.io/aquariumlog/guides/fr/algae.html"/>
+  </url>
+  <url>
     <loc>https://miyazawa-cmd.github.io/aquariumlog/guides/en/ammonia-nitrite-nitrate.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://miyazawa-cmd.github.io/aquariumlog/guides/en/ammonia-nitrite-nitrate.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://miyazawa-cmd.github.io/aquariumlog/guides/ja/ammonia-nitrite-nitrate.html"/>
